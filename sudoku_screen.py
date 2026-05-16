@@ -1,5 +1,7 @@
 """
 sudoku
+fran
+v: april 21 2026
 """
 # Imports
 import pygame, math, random
